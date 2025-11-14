@@ -1,4 +1,5 @@
 # TODO Themes (Microsoft, Ola, Swiggy) — React (Vite)
+<img width="1326" height="910" alt="Screenshot 2025-11-14 at 7 21 53 PM" src="https://github.com/user-attachments/assets/552d2b59-3bf0-4fae-8ac3-c4cb421089bb" />
 
 This is a minimal React + Vite TODO list that demonstrates:
 - Theme switcher (Microsoft / Ola / Swiggy styles)
